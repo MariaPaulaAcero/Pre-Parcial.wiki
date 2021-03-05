@@ -1,1 +1,1 @@
-efwe
+![diagrama de secuencia PRE parcial](https://user-images.githubusercontent.com/78038428/110064533-4343ee80-7d3b-11eb-9069-6be1efcb0b13.png)
