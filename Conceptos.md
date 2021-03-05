@@ -9,7 +9,8 @@ inicializar un objeto de diferentes maneras.  es permitir que un objeto iniciali
 Es útil para llamar todos los métodos de igual manera mirando que es lo que recibe cada método 
 
 
-##Beneficios 
+## Beneficios
+ 
 
 Flexibilidad
 Constructores 
